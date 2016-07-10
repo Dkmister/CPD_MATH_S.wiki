@@ -10,7 +10,8 @@ pandas(Linux/Windows/MAC): http://pandas.pydata.org/pandas-docs/stable/install.h
 Para usar o MathSearch , é necessário clonar o diretório contido em seu local preferido no seu computador.<br>
 No terminal/cmd selecione o diretório e execute o seguinte comando:<br>
 **python3 main.py** <br>
-Logo em seguida, será perguntando qual o nome desejado do arquivo de saída para visualização dos dados.Selecione o nome de sua escolha.<br>
+Logo em seguida, será perguntando qual o nome desejado do arquivo de saída para visualização dos dados.<br>
+Selecione o nome de sua preferência.<br>
 Aparecerá o menu com escolha:<br>
 1. Listagem de todos vídeos<br>
 2. Busca por substring nos vídeos<br>
