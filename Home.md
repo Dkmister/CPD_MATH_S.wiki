@@ -7,17 +7,17 @@ Python 3-5 : https://www.python.org/downloads/<br>
 pandas(Linux/Windows/MAC): http://pandas.pydata.org/pandas-docs/stable/install.html<br>
 
 # Como usar:
-Para usar o MathSearch , é necessário clonar o diretório contido em seu local preferido no seu computador.
-No terminal/cmd selecione o diretório e execute o seguinte comando:
-**python3 main.py**
-Logo em seguida, será perguntando qual o nome desejado do arquivo de saída para visualização dos dados.Selecione o nome de sua escolha.
-Aparecerá o menu com escolha:
+Para usar o MathSearch , é necessário clonar o diretório contido em seu local preferido no seu computador.<br>
+No terminal/cmd selecione o diretório e execute o seguinte comando:<br>
+**python3 main.py** <br>
+Logo em seguida, será perguntando qual o nome desejado do arquivo de saída para visualização dos dados.Selecione o nome de sua escolha.<br>
+Aparecerá o menu com escolha:<br>
 1. Listagem de todos vídeos
 2. Busca por substring nos vídeos
 99. Sair do programar
 
-Ao buscar pela substring de vídeos com conteúdo similiar, irá aparecer na tela para que o usuário insira a palavra que quer buscar.
-
-Ao fim aparecerá o nome dos vídeos que contem a substring. No arquivo estará o link ao lado do nome deles.
+Ao buscar pela substring de vídeos com conteúdo similiar, irá aparecer na tela para que o usuário insira a palavra que quer buscar.<br>
+<br>
+Ao fim aparecerá o nome dos vídeos que contem a substring. No arquivo estará o link ao lado do nome deles.<br>
 
 Os resultados estarão dentro do arquivo .txt selecionado
