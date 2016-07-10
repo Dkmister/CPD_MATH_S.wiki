@@ -2,9 +2,9 @@ Bem-vindo ao CPD_MATH_S wiki! / Welcome to CPD_MATH_S wiki!
 # Motivação:
 Este trabalho foi motivado a partir da falta de recursos para conseguir acesso a um banco de dados de objetos matemáticos, no caso links de YouTube dos canais MeSalva e TodaAMatematica
 # Antes de começar:
-É necessário que tenha instalado Python 3-5 em seu computador e a biblioteca pandas.
-Python 3-5 : https://www.python.org/downloads/
-pandas(Linux/Windows/MAC): http://pandas.pydata.org/pandas-docs/stable/install.html
+É necessário que tenha instalado Python 3-5 em seu computador e a biblioteca pandas.<br>
+Python 3-5 : https://www.python.org/downloads/<br>
+pandas(Linux/Windows/MAC): http://pandas.pydata.org/pandas-docs/stable/install.html<br>
 
 # Como usar:
 Para usar o MathSearch , é necessário clonar o diretório contido em seu local preferido no seu computador.
