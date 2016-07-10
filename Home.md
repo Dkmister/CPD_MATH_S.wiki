@@ -12,10 +12,10 @@ No terminal/cmd selecione o diretório e execute o seguinte comando:<br>
 **python3 main.py** <br>
 Logo em seguida, será perguntando qual o nome desejado do arquivo de saída para visualização dos dados.Selecione o nome de sua escolha.<br>
 Aparecerá o menu com escolha:<br>
-1. Listagem de todos vídeos
-2. Busca por substring nos vídeos
-99. Sair do programar
-
+1. Listagem de todos vídeos<br>
+2. Busca por substring nos vídeos<br>
+99. Sair do programar<br>
+<br>
 Ao buscar pela substring de vídeos com conteúdo similiar, irá aparecer na tela para que o usuário insira a palavra que quer buscar.<br>
 <br>
 Ao fim aparecerá o nome dos vídeos que contem a substring. No arquivo estará o link ao lado do nome deles.<br>
